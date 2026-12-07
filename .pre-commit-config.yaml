@@ -16,12 +16,12 @@ repos:
           - mdformat-myst
           - mdformat-black
   - repo: https://github.com/nbQA-dev/nbQA
-    rev: f96ec7f3b26a32619435686eb5813235f7e3327e  # frozen: 1.9.1
+    rev: 17b4395d5238ca4d795017d1678b9e916c2c5bc2  # frozen: 1.10.0
     hooks:
       - id: nbqa-ruff
         args: [--fix]
   # strip output because these demo outputs aren't public
   - repo: https://github.com/kynan/nbstripout
-    rev: f5da19ce3b7b40e97c12ee9cd8ce97f48f97ddf7  # frozen: 0.9.1
+    rev: da2cc151867afb69f79efbc67ef466593635acf5  # frozen: 0.9.2
     hooks:
       - id: nbstripout
